@@ -1,0 +1,31 @@
+package demo;
+
+import java.util.List;
+import org.springframework.ai.chat.client.ChatClient;
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.Bean;
+
+@SpringBootApplication
+public class StreamingExample {
+
+    public static void main(String[] args) {
+        SpringApplication.run(App.class, args);
+    }
+
+    @Bean
+    CommandLineRunner run(ChatClient.Builder builder) {
+        return args -> {
+            ChatClient chat = builder.build();
+            List<String> parts = chat.prompt()
+                    .user("Write three short sentences about Spring Boot.")
+                    .stream()
+                    .content()
+                    .collectList()
+                    .block();
+            System.out.println("chunks: " + parts.size());
+            System.out.println(String.join("", parts));
+        };
+    }
+}
