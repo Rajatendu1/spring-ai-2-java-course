@@ -7,15 +7,15 @@ Code for the video course on building AI features in Java with Spring AI 2.1 (Sp
 | # | Topic | Folder | Video |
 |---|-------|--------|-------|
 | 1 | Setup and your first ChatClient call | `ep01-first-call` | (link added when public) |
-| 2 | Prompts, templates and structured output | coming | |
-| 3 | Providers and options | coming | |
-| 4 | Tool calling | coming | |
-| 5 | Advisors and memory | coming | |
-| 6 | Embeddings, vector stores and ETL | coming | |
-| 7 | RAG | coming | |
-| 8 | MCP overview | coming | |
-| 9 | MCP security | coming | |
-| 10 | Agents | coming | |
+| 2 | Prompts, templates and structured output | `ep02-prompts-structured-output` | (link added when public) |
+| 3 | Providers and options | `ep03-providers-and-options` | (link added when public) |
+| 4 | Tool calling | `ep04-tool-calling` | (link added when public) |
+| 5 | Advisors and memory | `ep05-advisors-and-memory` | (link added when public) |
+| 6 | Embeddings, vector stores and ETL | `ep06-embeddings-vector-stores-etl` | (link added when public) |
+| 7 | RAG | `ep07-rag` | (link added when public) |
+| 8 | MCP overview | `ep08-mcp-overview` | (link added when public) |
+| 9 | MCP security | `ep09-mcp-security` | (link added when public) |
+| 10 | Agents | `ep10-agents` | (link added when public) |
 
 ## Setup
 
